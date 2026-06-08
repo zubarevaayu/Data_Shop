@@ -1,0 +1,185 @@
+shop: Связной
+categories:
+  - id: 224
+    name: Смартфоны
+  - id: 15
+    name: Аксессуары
+  - id: 1
+    name: Flash-накопители
+  - id: 5
+    name: Телевизоры
+
+goods:
+  - id: 4216292
+    category: 224
+    model: apple/iphone/xs-max
+    name: Смартфон Apple iPhone XS Max 512GB (золотистый)
+    price: 110000
+    price_rrc: 116990
+    quantity: 14
+    image: "https://avatars.mds.yandex.net/i?id=e39e0fc544730d3375e959967928cbdd37c244c2-6262780-images-thumbs&n=13"
+    parameters:
+      "Диагональ (дюйм)": 6.5
+      "Разрешение (пикс)": 2688x1242
+      "Встроенная память (Гб)": 512
+      "Цвет": золотистый
+  - id: 4216313
+    category: 224
+    model: apple/iphone/xr
+    name: Смартфон Apple iPhone XR 256GB (красный)
+    price: 65000
+    price_rrc: 69990
+    quantity: 9
+    image: "https://avatars.mds.yandex.net/get-marketpic/8072918/pic69c2b934e117404e035dc6529504201a/orig"
+    parameters:
+      "Диагональ (дюйм)": 6.1
+      "Разрешение (пикс)": 1792x828
+      "Встроенная память (Гб)": 256
+      "Цвет": красный
+  - id: 4216226
+    category: 224
+    model: apple/iphone/xr
+    name: Смартфон Apple iPhone XR 256GB (черный)
+    price: 65000
+    price_rrc: 69990
+    quantity: 5
+    image: "https://a.allegroimg.com/s720/11b1db/bea4b05945048330599a7416930a/Smartfon-Apple-iPhone-XR-3-GB-256-GB-BY81"
+    parameters:
+      "Диагональ (дюйм)": 6.1
+      "Разрешение (пикс)": 1792x828
+      "Встроенная память (Гб)": 256
+      "Цвет": черный
+  - id: 4672670
+    category: 224
+    model: apple/iphone/xr
+    name: Смартфон Apple iPhone XR 128GB (синий)
+    price: 60000
+    price_rrc: 64990
+    quantity: 7
+    image: "https://cdn1.technopark.ru/technopark/photos_resized/product/1000_1000/140822/1_140822.jpg"
+    parameters:
+      "Диагональ (дюйм)": 6.1
+      "Разрешение (пикс)": 1792x828
+      "Встроенная память (Гб)": 256
+      "Цвет": синий
+  - id: 1234567
+    category: 15
+    model: samsung/galaxy-s20
+    name: Smartphone Samsung Galaxy S20 128GB (black)
+    price: 80000
+    price_rrc: 84990
+    quantity: 5
+    image: "https://avatars.mds.yandex.net/get-mpic/18820978/2a0000019983fe69bddcdd317d83e9beb946/orig"
+    parameters:
+      "Screen Size (inches)": 6.2
+      "Resolution (pixels)": 3200x1440
+      "Internal Memory (GB)": 128
+      "Color": black
+  - id: 1234568
+    category: 15
+    model: samsung/galaxy-note20
+    name: Smartphone Samsung Galaxy Note20 256GB (mystic bronze)
+    price: 95000
+    price_rrc: 99990
+    quantity: 3
+    image: "https://avatars.mds.yandex.net/get-marketpic/12469358/pic37e2b85fb54da662dd4c99a4f6ecc756/orig"
+    parameters:
+      "Screen Size (inches)": 6.7
+      "Resolution (pixels)": 2400x1080
+      "Internal Memory (GB)": 256
+      "Color": mystic bronze
+  - id: 1235464569
+    category: 1
+    model: sandisk/ultra-flair-64gb
+    name: USB Flash Drive SanDisk Ultra Flair 64GB (silver)
+    price: 1500
+    price_rrc: 1990
+    quantity: 10
+    image: "https://avatars.mds.yandex.net/get-mpic/5216590/2a00000199ce3eaa284794e7284401a196f7/orig"
+    parameters:
+      "Capacity (GB)": 64
+      "Color": silver
+  - id: 1235434570
+    category: 1
+    model: kingston/datatraveler-32gb
+    name: USB Flash Drive Kingston DataTraveler 32GB (red)
+    price: 1000
+    price_rrc: 1290
+    quantity: 8
+    image: "https://basket-09.wbbasket.ru/vol1252/part125268/125268271/images/big/1.webp"
+    parameters:
+      "Capacity (GB)": 32
+      "Color": red
+  - id: 123544571
+    category: 224
+    model: xiaomi/mi-10t-pro
+    name: Smartphone Xiaomi Mi 10T Pro 256GB (cosmic black)
+    price: 70000
+    price_rrc: 74990
+    quantity: 6
+    image: "https://avatars.mds.yandex.net/get-marketpic/8167191/pic7c9537945a8f97eeb36f03d6bdb50c1e/orig"
+    parameters:
+      "Screen Size (inches)": 6.67
+      "Resolution (pixels)": 2400x1080
+      "Internal Memory (GB)": 256
+      "Color": cosmic black
+  - id: 1234572
+    category: 5
+    model: samsung/qled-q90r
+    name: Samsung QLED Q90R 65" 4K UHD Smart TV
+    price: 2500
+    price_rrc: 2999
+    quantity: 4
+    image: "https://avatars.mds.yandex.net/i?id=5a521b70aa8dc2f4a5c828246d76fed55a83ca43-10754966-images-thumbs&n=13"
+    parameters:
+      "Screen Size (inches)": 65
+      "Resolution (pixels)": 3840x2160
+      "Smart TV": true
+  - id: 123476573
+    category: 5
+    model: lg/oled-cx
+    name: LG OLED CX 55" 4K UHD Smart TV
+    price: 1800
+    price_rrc: 1999
+    quantity: 7
+    image: "https://cdn.cs.1worldsync.com/e2/ba/e2ba3bc3-5860-4ee9-98c0-47e584e1f535.jpg"
+    parameters:
+      "Screen Size (inches)": 55
+      "Resolution (pixels)": 3840x2160
+      "Smart TV": true
+  - id: 1234453574
+    category: 5
+    model: sony/bravia-x900h
+    name: Sony Bravia X900H 75" 4K UHD Smart TV
+    price: 3000
+    price_rrc: 3499
+    quantity: 3
+    image: "http://oyster.ignimgs.com/wordpress/stg.ign.com/2020/09/Sony-X900H-2-720x404.jpg"
+    parameters:
+      "Screen Size (inches)": 75
+      "Resolution (pixels)": 3840x2160
+      "Smart TV": true
+  - id: 123234575
+    category: 5
+    model: tcl/6-series
+    name: TCL 6-Series 55" 4K UHD Smart TV
+    price: 700
+    price_rrc: 799
+    quantity: 10
+    image: "https://avatars.mds.yandex.net/i?id=d9897e2c71f72d287243f070577dacecef13905b-13039834-images-thumbs&n=13"
+    parameters:
+      "Screen Size (inches)": 55
+      "Resolution (pixels)": 3840x2160
+      "Smart TV": true
+  - id: 123424576
+    category: 5
+    model: vizio/p-series-quantum
+    name: Vizio P-Series Quantum 65" 4K UHD Smart TV
+    price: 1200
+    price_rrc: 1299
+    quantity: 5
+    image: "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/f53d9d95-8199-4589-a5d8-d70a65c9e6de._AC_SR882,441_.jpg"
+    parameters:
+      "Screen Size (inches)": 65
+      "Resolution (pixels)": 3840x2160
+      "Smart TV": true
